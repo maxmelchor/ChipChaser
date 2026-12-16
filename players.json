@@ -1032,6 +1032,13 @@
     "injury": 0,
     "contingency": 8
   },
+  "william campbell": {
+    "baseValue": 65,
+    "scarcity": 1.25,
+    "ros": 0,
+    "injury": 0,
+    "contingency": 8
+  },
   "brian brown": {
     "baseValue": 65,
     "scarcity": 1.1,
@@ -9385,7 +9392,7 @@
     "baseValue": 65,
     "scarcity": 1.2,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "devin carter": {
@@ -9539,7 +9546,7 @@
     "baseValue": 65,
     "scarcity": 1.2,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "jjay mcafee": {
@@ -10800,7 +10807,7 @@
     "baseValue": 65,
     "scarcity": 1.15,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "matt corral": {
@@ -18190,7 +18197,7 @@
     "baseValue": 65,
     "scarcity": 1.1,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "tyler murphy": {
@@ -19692,7 +19699,7 @@
     "baseValue": 65,
     "scarcity": 1.1,
     "ros": 0,
-    "injury": -10,
+    "injury": 0,
     "contingency": 8
   },
   "larry fitzgerald": {
@@ -23232,7 +23239,7 @@
     "baseValue": 65,
     "scarcity": 1.25,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "tyler scott": {
@@ -23650,11 +23657,11 @@
     "injury": 0,
     "contingency": 8
   },
-  "cedrick wilson": {
+  "cedrick wilson jr.": {
     "baseValue": 65,
     "scarcity": 1.1,
     "ros": 0,
-    "injury": -10,
+    "injury": 0,
     "contingency": 8
   },
   "ryan flournoy": {
@@ -27038,7 +27045,7 @@
     "baseValue": 65,
     "scarcity": 1.2,
     "ros": 0,
-    "injury": -10,
+    "injury": 0,
     "contingency": 8
   },
   "trevon bradford": {
