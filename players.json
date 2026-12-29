@@ -3261,7 +3261,7 @@
     "baseValue": 65,
     "scarcity": 1.1,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "phillip lindsay": {
@@ -11185,7 +11185,7 @@
     "baseValue": 65,
     "scarcity": 1.15,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "john rhys plumlee": {
@@ -13484,7 +13484,7 @@
     "injury": 0,
     "contingency": 8
   },
-  "octavian smith": {
+  "octavian smith jr.": {
     "baseValue": 65,
     "scarcity": 1.1,
     "ros": 0,
@@ -13593,7 +13593,7 @@
     "baseValue": 65,
     "scarcity": 1.2,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "billy brown": {
@@ -13946,7 +13946,7 @@
     "baseValue": 91,
     "scarcity": 1.25,
     "ros": 5,
-    "injury": 0,
+    "injury": -10,
     "contingency": 2,
     "archetype": "Elusive / Satellite RB"
   },
@@ -16206,7 +16206,7 @@
     "baseValue": 92,
     "scarcity": 1.1,
     "ros": 5,
-    "injury": -10,
+    "injury": 0,
     "contingency": 0,
     "archetype": "Space & YAC Engine / Physical Slot"
   },
@@ -16690,7 +16690,7 @@
     "baseValue": 65,
     "scarcity": 1.25,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "lavance taylor": {
@@ -19818,7 +19818,7 @@
     "baseValue": 65,
     "scarcity": 1.15,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "terry swanson": {
@@ -27437,7 +27437,7 @@
     "baseValue": 65,
     "scarcity": 1.2,
     "ros": 0,
-    "injury": 0,
+    "injury": -10,
     "contingency": 8
   },
   "blake sims": {
